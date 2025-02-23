@@ -39,3 +39,20 @@
 
 ![image](https://github.com/user-attachments/assets/6dd6dbc5-3793-4015-a8e3-ad180c4243aa)
 
+
+
+7 comment for username,email
+
+
+
+![image](https://github.com/user-attachments/assets/44627901-0e4e-421c-8fac-07f8ce42f8ef)
+
+
+
+8 comment to commit txtfile
+
+
+
+
+![image](https://github.com/user-attachments/assets/086db3d9-f982-45e8-80d4-21bdd543816b)
+
