@@ -76,3 +76,12 @@
 
 ![image](https://github.com/user-attachments/assets/d18169d5-4e01-40d0-bbf2-a2b66458a8df)
 
+
+
+
+11 text file in git
+
+
+
+![image](https://github.com/user-attachments/assets/d20b4d07-860a-40b1-99e0-0c569a9e0b0a)
+
