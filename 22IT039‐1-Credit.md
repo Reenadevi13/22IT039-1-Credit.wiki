@@ -17,3 +17,9 @@
 
 ![image](https://github.com/user-attachments/assets/452faa91-d42a-44fe-ab15-1b272915eecd)
 
+
+
+3 Created github account
+
+4 created a docker account
+
