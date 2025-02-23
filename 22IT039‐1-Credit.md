@@ -85,3 +85,13 @@
 
 ![image](https://github.com/user-attachments/assets/d20b4d07-860a-40b1-99e0-0c569a9e0b0a)
 
+
+
+
+
+12 docker version
+
+
+
+
+![image](https://github.com/user-attachments/assets/dd077e23-2543-4982-b3ae-23b5aebbf714)
