@@ -119,3 +119,13 @@
 
 ![image](https://github.com/user-attachments/assets/feca1200-404c-4c63-b217-b4cf393cd269)
 
+
+
+
+11 comment for deleting container
+
+
+
+![image](https://github.com/user-attachments/assets/51dc8e1d-4b16-45b5-8a6c-88f3014a0ee9)
+
+
