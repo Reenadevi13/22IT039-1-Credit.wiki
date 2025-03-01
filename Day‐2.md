@@ -129,3 +129,15 @@
 ![image](https://github.com/user-attachments/assets/51dc8e1d-4b16-45b5-8a6c-88f3014a0ee9)
 
 
+
+
+12 comment for pulling docker images
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/30064359-5814-4d6b-8d3f-81b1bebdfcd3)
+ 
+
+
