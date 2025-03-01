@@ -69,3 +69,14 @@
 
 
 ![image](https://github.com/user-attachments/assets/e9bfed8d-c832-49f4-84b7-321e40473d92)
+
+
+
+
+
+7 comment for deleting images
+
+
+
+
+![image](https://github.com/user-attachments/assets/72bea39f-b633-49e0-9cd3-184ff6eced7d)
