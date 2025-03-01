@@ -6,3 +6,14 @@
 
 
 ![image](https://github.com/user-attachments/assets/3492b062-62cd-49ea-88ab-3966c13b2de8)
+
+
+
+
+
+2 comment for docker version
+
+
+
+
+![image](https://github.com/user-attachments/assets/cc5405f8-9151-4526-948e-d4b1c448b7bc)
