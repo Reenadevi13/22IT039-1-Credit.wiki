@@ -80,3 +80,15 @@
 
 
 ![image](https://github.com/user-attachments/assets/72bea39f-b633-49e0-9cd3-184ff6eced7d)
+
+
+
+
+8 docker image deleted
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/cc0e71b3-1372-4fc6-9955-653c02ee03d0)
+
