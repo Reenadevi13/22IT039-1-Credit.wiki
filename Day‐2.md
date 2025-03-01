@@ -60,3 +60,12 @@
 ![image](https://github.com/user-attachments/assets/db5c3a86-d0d6-46d7-b5e3-673af1dcfdd6)
 
 
+
+
+
+6 download docker image
+
+
+
+
+![image](https://github.com/user-attachments/assets/e9bfed8d-c832-49f4-84b7-321e40473d92)
