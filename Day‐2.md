@@ -151,3 +151,13 @@
 
 
 ![image](https://github.com/user-attachments/assets/0de166f2-3dac-405c-b19d-b6f82ee66742)
+
+
+
+
+14 comment for running docker image
+
+
+
+![image](https://github.com/user-attachments/assets/7e422f10-315a-4551-9b41-20687de32732)
+
