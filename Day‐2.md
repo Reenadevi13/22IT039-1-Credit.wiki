@@ -173,3 +173,14 @@
 ![image](https://github.com/user-attachments/assets/7336352a-d8ff-4dc8-82bf-ba9104c85ec2)
 
 
+
+
+16 opening in website by accessing localhost:39
+
+
+
+
+![image](https://github.com/user-attachments/assets/0dd9cd5e-bebe-4e2b-b628-829712da1f5c)
+
+
+
