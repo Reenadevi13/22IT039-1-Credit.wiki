@@ -201,3 +201,12 @@
 
 ![image](https://github.com/user-attachments/assets/dbbf9812-8b25-488d-a86a-2ab5f4b81f33)
 
+
+
+19 checking python version
+
+
+
+![image](https://github.com/user-attachments/assets/53e3bf33-df81-4467-a75e-fa88ecd21e40)
+
+
